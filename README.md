@@ -4,7 +4,7 @@ This repository provides code for protein sequence generation using ProtGPT2 und
 
 - Supervised Fine-Tuning (SFT)
 - Unconditioned Direct Preference Optimization (DPO)
-- Token-Aligned (Token-Conditioned) Multi-Objective DPO (tDPO)
+- Token-Aligned Multi-Objective DPO (tDPO)
 
 The focus is on antimicrobial peptides (AMPs) and related properties: non-toxicity, stability, and solubility.
 
